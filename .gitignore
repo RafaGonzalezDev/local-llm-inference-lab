@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+
+# Model files
+*.gguf
+*.ggml
+*.safetensors
+*.bin
+models/
+
+# Local tools and builds
+tools/
+llama.cpp/
+
+# Logs and runtime output
+logs/
+*.log
+*.pid
+*.sock
+
+# Benchmarks and generated artifacts
+benchmarks/
+results/
+artifacts/
+*.jsonl
+
+# Caches and build outputs
+.cache/
+build/
+dist/
+out/
+tmp/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
